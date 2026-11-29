@@ -1,0 +1,15 @@
+{
+  "paymentRequests": [
+    {
+      "id": "5e755983-ef6c-4d67-a7bb-ad2b61596da8",
+      "merchantWallet": "BXB4fSU7g7gF1Kkb9PfHhL196e7wgVpGyXQDvCZzhPTN",
+      "recipientLabel": "Addis Freelance Studio",
+      "amountUsdc": 15,
+      "referencePubkey": "8JH99CuRT68ng9XYv2jzd18bPkhfZWLGrB5ovpnGEavz",
+      "solanaPayUrl": "solana:BXB4fSU7g7gF1Kkb9PfHhL196e7wgVpGyXQDvCZzhPTN?amount=15&spl-token=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&reference=8JH99CuRT68ng9XYv2jzd18bPkhfZWLGrB5ovpnGEavz&label=Addis+Freelance+Studio&message=Invoice+%23104+-+Web+Design",
+      "status": "pending",
+      "createdAt": "2026-11-28T12:41:40.573Z"
+    }
+  ],
+  "remittanceTransfers": []
+}
